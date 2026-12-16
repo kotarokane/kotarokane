@@ -1,9 +1,9 @@
-### Halo, aku Kotaro Kane 👋
+### Hi, I'm Kotaro Kane 👋
 
-Aku membuat **[Kentang Launcher](https://github.com/kotarokane/kentang-launcher)**, launcher Roblox yang ringan untuk Windows.
+I make **[Kentang Launcher](https://github.com/kotarokane/kentang-launcher)**, a lightweight Roblox launcher for Windows.
 
-- Pilihan mode grafis, dari yang paling ringan sampai grafis tinggi
-- Info negara server saat masuk game
-- Update otomatis
+- Graphics modes, from the lightest to high quality
+- Shows the country of the server when you join a game
+- Updates itself
 
-**[Unduh versi terbaru](https://github.com/kotarokane/kentang-launcher/releases/latest)**
+**[Download the latest version](https://github.com/kotarokane/kentang-launcher/releases/latest)**
